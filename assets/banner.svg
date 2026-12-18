@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="plot-kisti-tracker banner">
+  <rect width="1200" height="360" fill="#0A1F44"/>
+  <rect y="344" width="1200" height="16" fill="#C9A227"/>
+  <g fill="none" stroke="#C9A227" stroke-width="3">
+    <rect x="70" y="80" width="200" height="200" rx="12"/>
+    <line x1="70" y1="140" x2="270" y2="140"/>
+    <line x1="70" y1="200" x2="270" y2="200"/>
+    <line x1="136" y1="80" x2="136" y2="280"/>
+    <line x1="203" y1="80" x2="203" y2="280"/>
+  </g>
+  <path d="M95 110 l18 18 l30 -34" fill="none" stroke="#C9A227" stroke-width="7" stroke-linecap="round"/>
+  <path d="M162 170 l18 18 l30 -34" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <text x="330" y="150" font-family="Georgia, serif" font-size="64" fill="#ffffff">plot-kisti-tracker</text>
+  <text x="333" y="205" font-family="Verdana, sans-serif" font-size="27" fill="#C9A227">Plot &amp; flat installments, tracked properly</text>
+  <text x="333" y="255" font-family="Verdana, sans-serif" font-size="21" fill="#c8d4ea">Plans · payments · aging · reminders · dashboard · receipts</text>
+  <text x="333" y="295" font-family="Verdana, sans-serif" font-size="19" fill="#8fa5c8">Bangladesh land developers and small teams · Python 3.11+ · zero dependencies</text>
+</svg>

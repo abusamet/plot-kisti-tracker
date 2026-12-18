@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 340" role="img" aria-label="plot-kisti-tracker architecture">
+<rect width="1080" height="340" fill="#f4f6fa"/>
+<text x="540" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#0A1F44">Architecture</text>
+<rect x="40" y="90" width="220" height="180" rx="12" fill="#0A1F44"/>
+<rect x="40" y="90" width="220" height="8" fill="#C9A227"/>
+<text x="150" y="140" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#ffffff">CLI + Library</text>
+<text x="150" y="180" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">plan · pay · statement</text>
+<text x="150" y="208" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">aging · reminders · demo</text>
+<text x="150" y="236" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">+ 12 more commands</text>
+<rect x="300" y="90" width="220" height="180" rx="12" fill="#0A1F44"/>
+<rect x="300" y="90" width="220" height="8" fill="#C9A227"/>
+<text x="410" y="140" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#ffffff">Tracker Core</text>
+<text x="410" y="180" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">allocation · late fees</text>
+<text x="410" y="208" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">cheques · refund · risk</text>
+<text x="410" y="236" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">commission · forecast</text>
+<rect x="560" y="90" width="220" height="180" rx="12" fill="#0A1F44"/>
+<rect x="560" y="90" width="220" height="8" fill="#C9A227"/>
+<text x="670" y="140" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#ffffff">JSON Store</text>
+<text x="670" y="180" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">buyers · payments</text>
+<text x="670" y="208" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">cheques · audit log</text>
+<text x="670" y="236" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">backup / restore</text>
+<rect x="820" y="90" width="220" height="180" rx="12" fill="#0A1F44"/>
+<rect x="820" y="90" width="220" height="8" fill="#C9A227"/>
+<text x="930" y="140" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#ffffff">Outputs</text>
+<text x="930" y="180" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">dashboard (stdlib HTTP)</text>
+<text x="930" y="208" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">printable receipts</text>
+<text x="930" y="236" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" fill="#c8d4ea">CSV · WhatsApp/SMS queue</text>
+<path d="M262 180 h34 m-10 -8 l10 8 l-10 8" fill="none" stroke="#C9A227" stroke-width="4"/>
+<path d="M522 180 h34 m-10 -8 l10 8 l-10 8" fill="none" stroke="#C9A227" stroke-width="4"/>
+<path d="M782 180 h34 m-10 -8 l10 8 l-10 8" fill="none" stroke="#C9A227" stroke-width="4"/>
+<text x="540" y="315" text-anchor="middle" font-family="Verdana, sans-serif" font-size="16" fill="#5a6a85">Standard library only · Decimal money · amounts never invented · local-first</text>
+</svg>
