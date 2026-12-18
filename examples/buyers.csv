@@ -1,0 +1,3 @@
+id,name,phone,project,plot,total_price,booking_money,down_payment,n_installments,start_date,due_day,agent,commission_pct,late_fee_pct,grace_days
+B101,Example Buyer One,01700000101,Green Valley Enclave,Plot A-01,2400000,100000,300000,20,2026-04-10,10,Sales Agent One,2,1,7
+B102,Example Buyer Two,01800000102,Lakeview Residences,Flat 3A,6500000,500000,1000000,25,2026-04-15,15,Sales Agent Two,1.5,0.5,10

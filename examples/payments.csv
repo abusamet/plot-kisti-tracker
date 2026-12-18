@@ -1,0 +1,4 @@
+buyer_id,date,amount,method,reference
+B101,2026-01-10,100000,bank,EXAMPLE-1
+B101,2026-02-10,300000,bank,EXAMPLE-2
+B102,2026-01-15,500000,bank,EXAMPLE-3
