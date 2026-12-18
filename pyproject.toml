@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plot-kisti-tracker"
+version = "0.1.0"
+description = "Bangladesh plot/flat installment (kisti) tracker: plans, payments, aging, reminders, dashboard"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Abu Samet Ibna Haque" },
+]
+keywords = ["bangladesh", "real-estate", "installments", "kisti", "plot", "flat", "collections", "dashboard"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# No optional dependencies: the library, CLI, and dashboard are
+# standard-library only.
+
+[project.scripts]
+plot-kisti-tracker = "plot_kisti_tracker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abusamet/plot-kisti-tracker"
+Repository = "https://github.com/abusamet/plot-kisti-tracker"
+Issues = "https://github.com/abusamet/plot-kisti-tracker/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
